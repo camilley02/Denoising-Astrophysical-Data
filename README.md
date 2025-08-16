@@ -1,4 +1,4 @@
-# Denoising-Synthetic-3D-Filaments
+# Denoising-Astrophysical-Data
 
 Implémentation, en PyTorch, de modèles de débruitage 3D (Autoencodeur convolutif et UNet 3D) pour des données astrophysiques issues du spectromètre-imageur SITELLE.
 Ce projet fait suite au projet précédent Denoising-Synthetic-3D-Filaments, également disponible sur GitHub.
